@@ -1,0 +1,9 @@
+node_modules
+*.db
+.git
+.gitignore
+.env*
+README.md
+CLAUDE.md
+.cursor
+.DS_Store

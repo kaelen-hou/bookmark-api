@@ -92,6 +92,26 @@ bun run db:migrate   # Apply migrations
 bun run db:studio    # Open Drizzle Studio
 ```
 
+## Docker
+
+### Build
+
+```bash
+docker build -t bookmark-api .
+```
+
+### Run
+
+```bash
+docker run -d -p 3000:3000 --name bookmark-api bookmark-api
+```
+
+### With persistent data
+
+```bash
+docker run -d -p 3000:3000 -v $(pwd)/data:/app/bookmarks.db --name bookmark-api bookmark-api
+```
+
 ## License
 
 MIT
